@@ -24,10 +24,13 @@ body {
 }
 a { color: var(--blue); }
 
-header { padding-bottom: 3.5mm; border-bottom: .75pt solid var(--rule); }
+header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 3.5mm; border-bottom: .75pt solid var(--rule); }
 h1 { font-size: 22pt; line-height: 1.1; font-weight: 700; color: var(--title); }
 .role { font-size: 12pt; color: var(--blue); margin-top: 1.5mm; }
 .contact { font-size: 9pt; color: var(--muted); margin-top: 2mm; line-height: 1.6; }
+.search { padding-left: 4mm; border-left: 1.5pt solid var(--blue); font-size: 9pt; line-height: 1.5; color: var(--muted); }
+.search > * { display: block; }
+.search strong { font-size: 12pt; color: var(--title); }
 .sep { margin: 0 2mm; }
 
 section { margin-top: 3.4mm; }
@@ -47,7 +50,6 @@ ul.projects { margin-top: 0; }
 ul.projects li + li { margin-top: 1.4mm; }
 ul.projects strong { color: var(--title); }
 .tech { color: var(--muted); }
-.status { font-style: italic; color: var(--meta); }
 
 .skills { display: grid; grid-template-columns: 38mm 1fr; row-gap: .8mm; }
 .skills dt { font-weight: 700; color: var(--title); }
@@ -56,17 +58,24 @@ ul.projects strong { color: var(--title); }
 <body>
 
 <header>
-  <h1>Louison Feuvrais</h1>
-  <p class="role">Concepteur développeur d'applications</p>
-  <p class="contact">
-    Nantes, France<span class="sep">|</span><a href="mailto:contact@louisonfeuvrais.fr">contact@louisonfeuvrais.fr</a><br>
-    <a href="https://www.linkedin.com/in/louison-feuvrais-69241a232/">LinkedIn</a><span class="sep">|</span><a href="https://louisonfeuvrais.fr/">Portfolio</a>
+  <div>
+    <h1>Louison Feuvrais</h1>
+    <p class="role">Concepteur développeur d'applications</p>
+    <p class="contact">
+      Nantes, France<span class="sep">|</span><a href="mailto:contact@louisonfeuvrais.fr">contact@louisonfeuvrais.fr</a><br>
+      <a href="https://www.linkedin.com/in/louison-feuvrais-69241a232/">LinkedIn</a><span class="sep">|</span><a href="https://louisonfeuvrais.fr/">Portfolio</a>
+    </p>
+  </div>
+  <p class="search">
+    <span>Je recherche</span>
+    <strong>Alternance de 2 ans</strong>
+    <span>2027 – 2029</span>
   </p>
 </header>
 
 <section>
   <h2>Profil</h2>
-  <p>Étudiant en alternance chez Etix Everywhere depuis janvier 2026 (titre Concepteur Développeur d'Applications, ENI), spécialisé sur les stacks <strong>Java / Spring Boot</strong> et <strong>Angular</strong>. J'interviens de la spécification au déploiement : modélisation des données, API REST, interfaces, tests et CI/CD.</p>
+  <p>Je recherche une <strong>alternance de deux ans (2027 – 2029)</strong> pour préparer le titre Expert en Architecture et Solutions Data &amp; IA (Bac+5) à l'ENI. Actuellement en alternance chez Etix Everywhere depuis janvier 2026 (titre Concepteur Développeur d'Applications, ENI), je suis spécialisé sur les stacks <strong>Java / Spring Boot</strong> et <strong>Angular</strong>. J'interviens de la spécification au déploiement : modélisation des données, API REST, interfaces, tests et CI/CD.</p>
 </section>
 
 <section>
@@ -107,9 +116,9 @@ ul.projects strong { color: var(--title); }
 <section>
   <h2>Projets</h2>
   <ul class="projects">
-    <li><strong>Stash</strong> <span class="status">(en développement)</span> — application de veille pour enregistrer, étiqueter et retrouver articles, vidéos, dépôts et vulnérabilités de sécurité <span class="tech">(Spring Boot, MongoDB, Angular, PrimeNG, Docker)</span></li>
-    <li><strong>Room Booking</strong> <span class="status">(fonctionnel)</span> — réservation de salles de réunion : API REST sécurisée par JWT avec trois rôles, réunions récurrentes et invitations <span class="tech">(Spring Boot, Spring Security, PostgreSQL, Liquibase, Angular, Docker)</span></li>
-    <li><strong>IA d'analyse de badminton</strong> <span class="status">(en développement)</span> — analyse de la vidéo d'un match : suivi du volant et des joueurs, reconnaissance des coups et statistiques <span class="tech">(Python, vision par ordinateur, deep learning)</span></li>
+    <li><strong>Stash</strong> — application de veille pour enregistrer, étiqueter et retrouver articles, vidéos, dépôts et vulnérabilités de sécurité <span class="tech">(Spring Boot, MongoDB, Angular, PrimeNG, Docker)</span></li>
+    <li><strong>Room Booking</strong> — réservation de salles de réunion : API REST sécurisée par JWT avec trois rôles, réunions récurrentes et invitations <span class="tech">(Spring Boot, Spring Security, PostgreSQL, Liquibase, Angular, Docker)</span></li>
+    <li><strong>IA d'analyse de badminton</strong> — analyse de la vidéo d'un match : suivi du volant et des joueurs, reconnaissance des coups et statistiques <span class="tech">(Python, vision par ordinateur, deep learning)</span></li>
   </ul>
 </section>
 
